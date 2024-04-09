@@ -1,6 +1,6 @@
 Pages:
  - [Home - (here)]()
- - [Recipes](https://github.com/dmidlo/DayZPlayersClub-Namalsk-Hardcore-with-Bots/wiki/Wiki-Home-%E2%80%90-DayZ-Players-Club-%E2%80%90-Forged-Territories)
+ - [Recipes](https://github.com/dmidlo/DayZPlayersClub-Namalsk-Hardcore-with-Bots/wiki/Recipes)
 
 They say the island itself wants to kill you. The other survivors…. need to.
 
