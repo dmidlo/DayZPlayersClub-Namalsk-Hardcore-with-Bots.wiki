@@ -1,3 +1,7 @@
+Pages:
+ - [Home - (here)]()
+ - [Recipes](https://github.com/dmidlo/DayZPlayersClub-Namalsk-Hardcore-with-Bots/wiki/Wiki-Home-%E2%80%90-DayZ-Players-Club-%E2%80%90-Forged-Territories)
+
 They say the island itself wants to kill you. The other survivors…. need to.
 
 With no factions to rely on, no traders to ease your journey, and the harsh environment of Namalsk itself challenging every step, “Forged Territories” strips DayZ down to its core, delivering an unparalleled hardcore experience. Here, survival isn’t handed to you; it’s earned through strategy, skill, and the will to survive the forsaken island.
