@@ -1,5 +1,5 @@
 Pages:
- - [Home - (here)]()
+ - [Wiki Home](https://github.com/dmidlo/DayZPlayersClub-Namalsk-Hardcore-with-Bots/wiki)
  - [Recipes](https://github.com/dmidlo/DayZPlayersClub-Namalsk-Hardcore-with-Bots/wiki/Recipes)
 
 They say the island itself wants to kill you. The other survivors…. need to.
